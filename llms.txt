@@ -1,0 +1,19 @@
+# nonprofit-content-search-semantic-search-nonprofit-python-m
+
+> Typed Python semantic search for donor receipts, volunteer reminders, and campaign reports.
+
+## What this repository proves
+
+User outcome: A runnable audience-aware search boundary with a focused migration test and rollback plan.
+Use case: nonprofit semantic search
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query
+Runnable entry points: see README.md
+Verification sources: `tests/test_audience_boundary.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
